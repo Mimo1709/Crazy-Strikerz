@@ -1,0 +1,17 @@
+node_modules/
+dist/
+desktop/release/
+coverage/
+*.log
+.DS_Store
+.vscode/
+
+# Ulti telemetry recorded by the server
+server/telemetry/
+
+# Secrets locaux (lien de la base de données) : jamais sur GitHub
+.env
+.env.*
+!.env.example
+__pycache__/
+Claude outputs/

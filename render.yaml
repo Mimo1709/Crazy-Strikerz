@@ -1,0 +1,19 @@
+# Jeu en ligne sur Render (https://render.com) : un seul service web sert la page du jeu
+# et le serveur de jeu Colyseus (WebSocket sécurisé wss://, fourni par Render).
+services:
+  - type: web
+    name: crazy-strikerz
+    runtime: node
+    plan: free
+    region: frankfurt
+    # Les outils de build (Vite, TypeScript) sont des dépendances de développement.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run server
+    healthCheckPath: /server-info
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: '24'
+      # Lien de la base PostgreSQL (Neon) des comptes joueurs : secret, saisi dans le tableau de bord Render.
+      - key: DATABASE_URL
+        sync: false

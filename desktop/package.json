@@ -1,0 +1,24 @@
+{
+  "name": "crazy-strikerz-desktop",
+  "productName": "Crazy Strikerz",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Application PC et Mac du jeu Crazy Strikerz (Electron)",
+  "author": "Mohamed Erraji",
+  "type": "module",
+  "main": "dist/main.mjs",
+  "scripts": {
+    "bundle": "node scripts/bundle.mjs",
+    "start": "npm run bundle && electron .",
+    "typecheck": "tsc -p . --noEmit",
+    "dist:win": "npm run bundle && electron-builder --win --publish never",
+    "dist:mac": "npm run bundle && electron-builder --mac --publish never"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3"
+  }
+}

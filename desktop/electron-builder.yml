@@ -1,0 +1,35 @@
+appId: fr.mohamederraji.crazystrikerz
+productName: Crazy Strikerz
+directories:
+  output: release
+  buildResources: build
+# Everything is already in dist/: the window, the LAN server and the built game (see scripts/bundle.mjs).
+files:
+  - dist/**/*
+  - package.json
+electronLanguages: [fr, en-US]
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  # A plain installer: two clicks, for this user only (no administrator password).
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: always
+  artifactName: Crazy-Strikerz-Setup-${version}.${ext}
+
+mac:
+  category: public.app-category.sports-games
+  # One file for the Apple chips and the Intel ones.
+  target:
+    - target: dmg
+      arch: [universal]
+  # No paid Apple account: signed "ad hoc", so macOS asks once before opening it (see the README).
+  identity: '-'
+  hardenedRuntime: false
+  extendInfo:
+    NSLocalNetworkUsageDescription: Crazy Strikerz utilise le wifi pour jouer en LAN avec tes amis.
+dmg:
+  artifactName: Crazy-Strikerz-${version}-mac.${ext}

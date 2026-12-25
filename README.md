@@ -10,7 +10,7 @@
 
 `TypeScript` `Three.js` `Colyseus` `Real-time multiplayer` `PostgreSQL` `Electron`
 
-**Contents:** [The game](#the-game) · [Screenshots](#screenshots) · [Ultimates](#ultimates) · [The clash](#the-clash) · [How it works](#how-it-works) · [Technologies](#technologies) · [Status](#status)
+**Contents:** [The game](#the-game) · [Screenshots](#screenshots) · [Ultimates](#ultimates) · [The clash](#the-clash) · [How it works](#how-it-works) · [Technologies](#technologies) · [Run it](#run-it) · [Where things are](#where-things-are) · [Status](#status)
 
 ## The game
 
@@ -71,8 +71,35 @@ Someone launches an ultimate right next to you, and yours is ready? You can answ
 | **Electron** | The Windows and Mac app |
 | **Vitest, GitHub Actions** | Automatic tests on every change |
 
+## Run it
+
+You need [Node.js](https://nodejs.org) 22.12 or newer.
+
+```bash
+npm ci
+npm run lan
+```
+
+Then open http://localhost:2567. Friends on the same Wi-Fi can join with the address shown in the terminal. Without a database, accounts only last until the server stops; to keep them, copy `.env.example` to `.env` and fill it in.
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | The game alone, against bots, on http://localhost:5173 |
+| `npm test` | All the automatic tests |
+| `npm run desktop` | The Windows and Mac app (run `npm ci --prefix desktop` first) |
+
+## Where things are
+
+| Folder | What is inside |
+|---|---|
+| [`shared/`](shared) | The rules of the game: ball, players, tackles, ultimates, bots |
+| [`client/`](client) | The 3D, the menus, the controls and the sound |
+| [`server/`](server) | Online matches, accounts and ranking |
+| [`desktop/`](desktop) | The Windows and Mac app |
+| [`docs/`](docs) | The [player guide](docs/USAGE.md) and the [architecture](docs/ARCHITECTURE.md), in French |
+
 ## Status
 
-The game is still in development, as part of my studies at EPITECH. The source code is not here yet: this page shows the project while I finish it.
+The game is still in development, as part of my studies at EPITECH.
 
 You can also find it in my portfolio: **[mohamed-erraji.github.io](https://mohamed-erraji.github.io/)**

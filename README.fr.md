@@ -10,7 +10,7 @@
 
 `TypeScript` `Three.js` `Colyseus` `Multijoueur en temps réel` `PostgreSQL` `Electron`
 
-**Sommaire :** [Le jeu](#le-jeu) · [Captures](#captures) · [Les ultis](#les-ultis) · [Le clash](#le-clash) · [Comment ça marche](#comment-ça-marche) · [Technologies](#technologies) · [Où ça en est](#où-ça-en-est)
+**Sommaire :** [Le jeu](#le-jeu) · [Captures](#captures) · [Les ultis](#les-ultis) · [Le clash](#le-clash) · [Comment ça marche](#comment-ça-marche) · [Technologies](#technologies) · [Le lancer chez soi](#le-lancer-chez-soi) · [Où se trouve quoi](#où-se-trouve-quoi) · [Où ça en est](#où-ça-en-est)
 
 ## Le jeu
 
@@ -69,8 +69,35 @@ Quelqu'un lance une ulti juste à côté de toi, et la tienne est prête ? Tu pe
 | **Electron** | L'application Windows et Mac |
 | **Vitest, GitHub Actions** | Des tests automatiques à chaque changement |
 
+## Le lancer chez soi
+
+Il faut [Node.js](https://nodejs.org) 22.12 ou plus récent.
+
+```bash
+npm ci
+npm run lan
+```
+
+Ensuite, ouvre http://localhost:2567. Tes amis sur le même wifi peuvent te rejoindre avec l'adresse affichée dans le terminal. Sans base de données, les comptes sont perdus quand le serveur s'arrête ; pour les garder, copie `.env.example` en `.env` et remplis-le.
+
+| Commande | Ce qu'elle fait |
+|---|---|
+| `npm run dev` | Le jeu seul, contre des bots, sur http://localhost:5173 |
+| `npm test` | Tous les tests automatiques |
+| `npm run desktop` | L'application Windows et Mac (faire `npm ci --prefix desktop` avant) |
+
+## Où se trouve quoi
+
+| Dossier | Ce qu'il y a dedans |
+|---|---|
+| [`shared/`](shared) | Les règles du jeu : ballon, joueurs, tacles, ultis, bots |
+| [`client/`](client) | La 3D, les menus, les commandes et le son |
+| [`server/`](server) | Les parties en ligne, les comptes et le classement |
+| [`desktop/`](desktop) | L'application Windows et Mac |
+| [`docs/`](docs) | Le [guide du joueur](docs/USAGE.md) et l'[architecture](docs/ARCHITECTURE.md) |
+
 ## Où ça en est
 
-Le jeu est encore en développement, dans le cadre de mes études à EPITECH. Le code n'est pas encore ici : cette page présente le projet en attendant qu'il soit fini.
+Le jeu est encore en développement, dans le cadre de mes études à EPITECH.
 
 Il est aussi dans mon portfolio : **[mohamed-erraji.github.io](https://mohamed-erraji.github.io/)**

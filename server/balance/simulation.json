@@ -1,0 +1,83 @@
+{
+  "at": "2026-12-03T22:00:22.031Z",
+  "results": [
+    {
+      "matches": 300,
+      "mode": "2v2",
+      "duration": 120,
+      "ultis": {
+        "fire-shot": {
+          "uses": 1202,
+          "goalsWithin5s": 609,
+          "wins": 40,
+          "losses": 45,
+          "winRate": 0.471,
+          "goalRate": 0.507
+        },
+        "flash-dribble": {
+          "uses": 504,
+          "goalsWithin5s": 220,
+          "wins": 57,
+          "losses": 44,
+          "winRate": 0.564,
+          "goalRate": 0.437
+        },
+        "wall": {
+          "uses": 190,
+          "goalsWithin5s": 0,
+          "wins": 21,
+          "losses": 28,
+          "winRate": 0.429,
+          "goalRate": 0
+        },
+        "freeze": {
+          "uses": 863,
+          "goalsWithin5s": 41,
+          "wins": 55,
+          "losses": 44,
+          "winRate": 0.556,
+          "goalRate": 0.048
+        }
+      }
+    },
+    {
+      "matches": 300,
+      "mode": "3v3",
+      "duration": 120,
+      "ultis": {
+        "fire-shot": {
+          "uses": 766,
+          "goalsWithin5s": 403,
+          "wins": 224,
+          "losses": 99,
+          "winRate": 0.693,
+          "goalRate": 0.526
+        },
+        "flash-dribble": {
+          "uses": 741,
+          "goalsWithin5s": 287,
+          "wins": 211,
+          "losses": 164,
+          "winRate": 0.563,
+          "goalRate": 0.387
+        },
+        "wall": {
+          "uses": 275,
+          "goalsWithin5s": 0,
+          "wins": 89,
+          "losses": 139,
+          "winRate": 0.39,
+          "goalRate": 0
+        },
+        "freeze": {
+          "uses": 846,
+          "goalsWithin5s": 107,
+          "wins": 222,
+          "losses": 166,
+          "winRate": 0.572,
+          "goalRate": 0.126
+        }
+      }
+    }
+  ]
+}

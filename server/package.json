@@ -1,0 +1,26 @@
+{
+  "name": "@crazy-strikerz/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serveur de jeu autoritaire (Colyseus) : mode LAN, puis en ligne",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "lan": "tsx src/lan.ts",
+    "simulate": "tsx scripts/simulate-ultis.ts"
+  },
+  "dependencies": {
+    "@colyseus/core": "^0.18.18",
+    "@colyseus/schema": "^5.0.36",
+    "@colyseus/ws-transport": "^0.18.4",
+    "@crazy-strikerz/shared": "0.1.0",
+    "express": "^5.2.1",
+    "pg": "^8.23.1",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@colyseus/sdk": "^0.18.5",
+    "@types/express": "^5.0.6",
+    "@types/pg": "^8.23.1"
+  }
+}
